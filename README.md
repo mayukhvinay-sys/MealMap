@@ -1,20 +1,17 @@
-# Food-A-Holic — MERN Recipe App (Minimal)
+# MealMap
 
-## Setup
+MealMap helps you plan what to eat around what you already have. Keep a virtual pantry, watch expiry dates, build a weekly meal plan, and turn the plan into a grocery list that stays within budget.
 
-Backend:
-1. cd backend
-2. cp .env.example .env   (edit MONGO_URI and JWT_SECRET)
-3. npm install
-4. npm run seed   # optional, adds two sample recipes
-5. npm run dev    # or npm start
+## Current app
 
-Frontend:
-1. cd frontend
-2. npm install
-3. set REACT_APP_API_URL if backend not at default http://localhost:5000/api
-4. npm start
+The React web dashboard includes a weekly meal calendar, pantry search and item entry, expiry indicators, grocery list check-offs, estimated grocery spend, food-saving progress, and pantry-friendly meal suggestions. The dashboard currently uses sample data held in the browser session; it is a front-end prototype.
 
-Notes:
-- This is a minimal working starter. It assumes MongoDB is running and accessible.
-- For production, add CORS restrictions, input validation, and secure JWT usage.
+## Run locally
+
+```sh
+cd frontend
+npm install
+npm start
+```
+
+The existing Express/MongoDB API in `backend` supports the original recipe and account prototype. The planned product stack is React Native, FastAPI, PostgreSQL, OR-Tools, and recommendation algorithms; those services are not implemented in this repository yet.

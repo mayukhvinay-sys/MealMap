@@ -12,7 +12,7 @@ export default function App() {
   return (
     <div className="app-root">
       <NavBar />
-      <main style={{ padding: 20 }}>
+      <main className={window.location.pathname === '/' ? '' : 'legacy-main'}>
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/search" element={<SearchResults />} />
