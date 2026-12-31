@@ -1,4 +1,9 @@
-node_modules
+node_modules/
 .env
-dist
-buildgit add .
+dist/
+frontend/build/
+frontend/android/.gradle/
+frontend/android/local.properties
+frontend/android/**/build/
+.tooling/
+MealMap.apk

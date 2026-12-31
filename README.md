@@ -15,3 +15,15 @@ npm start
 ```
 
 The existing Express/MongoDB API in `backend` supports the original recipe and account prototype. The planned product stack is React Native, FastAPI, PostgreSQL, OR-Tools, and recommendation algorithms; those services are not implemented in this repository yet.
+
+## Build an Android APK
+
+The React app is wrapped with Capacitor. Install Node.js 22+, Android Studio, Android SDK Platform 36, and JDK 21. From a terminal in `frontend`, run:
+
+```sh
+npm install
+npm run android:init   # only needed the first time
+npm run android:apk
+```
+
+The shareable debug APK is created at `frontend/android/app/build/outputs/apk/debug/app-debug.apk`. You can send it directly to Android users for testing; their device may ask them to allow installation from that file source. A Play Store or production release needs a separate release signing key.

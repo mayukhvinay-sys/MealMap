@@ -1,0 +1,8 @@
+{
+  "appId": "com.mealmap.mobile",
+  "appName": "MealMap",
+  "webDir": "build",
+  "android": {
+    "allowMixedContent": false
+  }
+}
